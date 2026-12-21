@@ -1,0 +1,301 @@
+Id,Label,conference,source_type,color_hex
+1,Texas A&M-Corpus Christi,Southland,schedule_owner,#7B4173
+2,Abilene Christian,Southland,schedule_owner,#7B4173
+3,Air Force,Mountain West,schedule_owner,#BD9E39
+4,Alabama,SEC,schedule_owner,#D6616B
+5,Alabama A&M,SWAC,schedule_owner,#CE6DBD
+6,Alabama St.,SWAC,schedule_owner,#CE6DBD
+7,Albany (NY),America East,schedule_owner,#FF7F0E
+8,Alcorn,SWAC,schedule_owner,#CE6DBD
+9,Appalachian St.,Sun Belt,schedule_owner,#A55194
+10,Arizona,Pac-12,schedule_owner,#843C39
+11,Arizona St.,Pac-12,schedule_owner,#843C39
+12,Ark.-Pine Bluff,SWAC,schedule_owner,#CE6DBD
+13,Arkansas,SEC,schedule_owner,#D6616B
+14,Arkansas St.,Sun Belt,schedule_owner,#A55194
+15,Army West Point,Patriot League,schedule_owner,#AD494A
+16,Auburn,SEC,schedule_owner,#D6616B
+17,Austin Peay,Ohio Valley,schedule_owner,#E7CB94
+18,Ball St.,Mid-American,schedule_owner,#CEDB9C
+19,Baylor,Big 12,schedule_owner,#8C564B
+20,Belmont,Ohio Valley,schedule_owner,#E7CB94
+21,Bethune-Cookman,MEAC,schedule_owner,#B5CF6B
+22,Binghamton,America East,schedule_owner,#FF7F0E
+23,Boston College,ACC,schedule_owner,#1F77B4
+24,Bowling Green,Mid-American,schedule_owner,#CEDB9C
+25,Bradley,Missouri Valley,schedule_owner,#8C6D31
+26,Brown,Ivy League,schedule_owner,#637939
+27,Bucknell,Patriot League,schedule_owner,#AD494A
+28,Buffalo,Mid-American,schedule_owner,#CEDB9C
+29,Butler,Big East,schedule_owner,#E377C2
+30,BYU,West Coast,schedule_owner,#2196F3
+31,Cal Poly,Big West,schedule_owner,#17BECF
+32,Cal St. Fullerton,Big West,schedule_owner,#17BECF
+33,California,Pac-12,schedule_owner,#843C39
+34,Campbell,Big South,schedule_owner,#7F7F7F
+35,Canisius,MAAC,schedule_owner,#8CA252
+36,Central Ark.,Southland,schedule_owner,#7B4173
+37,Central Conn. St.,Northeast,schedule_owner,#E7BA52
+38,Central Mich.,Mid-American,schedule_owner,#CEDB9C
+39,Charleston So.,Big South,schedule_owner,#7F7F7F
+40,Charlotte,Conference USA,schedule_owner,#5254A3
+41,Chicago St.,Western Athletic,schedule_owner,#4CAF50
+42,Cincinnati,American Athletic,schedule_owner,#2CA02C
+43,Clemson,ACC,schedule_owner,#1F77B4
+44,Coastal Caro.,Big South,schedule_owner,#7F7F7F
+45,Col. of Charleston,Colonial Athletic,schedule_owner,#393B79
+46,Columbia,Ivy League,schedule_owner,#637939
+47,Coppin St.,MEAC,schedule_owner,#B5CF6B
+48,Cornell,Ivy League,schedule_owner,#637939
+49,Creighton,Big East,schedule_owner,#E377C2
+50,CSU Bakersfield,Western Athletic,schedule_owner,#4CAF50
+51,CSUN,Big West,schedule_owner,#17BECF
+52,Dallas Baptist,Missouri Valley,schedule_owner,#8C6D31
+53,Dartmouth,Ivy League,schedule_owner,#637939
+54,Davidson,Atlantic 10,schedule_owner,#D62728
+55,Dayton,Atlantic 10,schedule_owner,#D62728
+56,Delaware,Colonial Athletic,schedule_owner,#393B79
+57,Delaware St.,MEAC,schedule_owner,#B5CF6B
+58,Duke,ACC,schedule_owner,#1F77B4
+59,East Carolina,American Athletic,schedule_owner,#2CA02C
+60,Eastern Ill.,Ohio Valley,schedule_owner,#E7CB94
+61,Eastern Ky.,Ohio Valley,schedule_owner,#E7CB94
+62,Eastern Mich.,Mid-American,schedule_owner,#CEDB9C
+63,Elon,Colonial Athletic,schedule_owner,#393B79
+64,ETSU,Southern,schedule_owner,#E7969C
+65,Evansville,Missouri Valley,schedule_owner,#8C6D31
+66,Fairfield,MAAC,schedule_owner,#8CA252
+67,Fairleigh Dickinson,Northeast,schedule_owner,#E7BA52
+68,FGCU,Atlantic Sun,schedule_owner,#9467BD
+69,FIU,Conference USA,schedule_owner,#5254A3
+70,Fla. Atlantic,Conference USA,schedule_owner,#5254A3
+71,Florida,SEC,schedule_owner,#D6616B
+72,Florida A&M,MEAC,schedule_owner,#B5CF6B
+73,Florida St.,ACC,opponent_only,#1F77B4
+74,Fordham,Atlantic 10,schedule_owner,#D62728
+75,Fresno St.,Mountain West,schedule_owner,#BD9E39
+76,Furman,Southern,schedule_owner,#E7969C
+77,Ga. Southern,Sun Belt,schedule_owner,#A55194
+78,Gardner-Webb,Big South,schedule_owner,#7F7F7F
+79,George Mason,Atlantic 10,schedule_owner,#D62728
+80,George Washington,Atlantic 10,schedule_owner,#D62728
+81,Georgia,SEC,schedule_owner,#D6616B
+82,Georgia St.,Sun Belt,schedule_owner,#A55194
+83,Georgia Tech,ACC,schedule_owner,#1F77B4
+84,Gonzaga,West Coast,schedule_owner,#2196F3
+85,Grambling,SWAC,schedule_owner,#CE6DBD
+86,Grand Canyon,Western Athletic,schedule_owner,#4CAF50
+87,Hartford,America East,schedule_owner,#FF7F0E
+88,Harvard,Ivy League,schedule_owner,#637939
+89,Hawaii,Big West,schedule_owner,#17BECF
+90,High Point,Big South,schedule_owner,#7F7F7F
+91,Hofstra,Colonial Athletic,schedule_owner,#393B79
+92,Holy Cross,Patriot League,schedule_owner,#AD494A
+93,Houston,American Athletic,schedule_owner,#2CA02C
+94,Houston Baptist,Southland,schedule_owner,#7B4173
+95,Ill.-Chicago,Horizon League,schedule_owner,#6B6ECF
+96,Illinois,Big Ten,schedule_owner,#BCBD22
+97,Illinois St.,Missouri Valley,schedule_owner,#8C6D31
+98,Incarnate Word,Southland,schedule_owner,#7B4173
+99,Indiana,Big Ten,schedule_owner,#BCBD22
+100,Indiana St.,Missouri Valley,schedule_owner,#8C6D31
+101,Iona,MAAC,schedule_owner,#8CA252
+102,Iowa,Big Ten,schedule_owner,#BCBD22
+103,IPFW,The Summit League,schedule_owner,#DE9ED6
+104,Jackson St.,SWAC,schedule_owner,#CE6DBD
+105,Jacksonville,Atlantic Sun,schedule_owner,#9467BD
+106,Jacksonville St.,Ohio Valley,schedule_owner,#E7CB94
+107,James Madison,Colonial Athletic,schedule_owner,#393B79
+108,Kansas,Big 12,schedule_owner,#8C564B
+109,Kansas St.,Big 12,schedule_owner,#8C564B
+110,Kennesaw St.,Atlantic Sun,schedule_owner,#9467BD
+111,Kent St.,Mid-American,schedule_owner,#CEDB9C
+112,Kentucky,SEC,schedule_owner,#D6616B
+113,La Salle,Atlantic 10,schedule_owner,#D62728
+114,La.-Lafayette,Sun Belt,schedule_owner,#A55194
+115,La.-Monroe,Sun Belt,schedule_owner,#A55194
+116,Lafayette,Patriot League,schedule_owner,#AD494A
+117,Lamar,Southland,schedule_owner,#7B4173
+118,Lehigh,Patriot League,schedule_owner,#AD494A
+119,Liberty,Big South,schedule_owner,#7F7F7F
+120,Lipscomb,Atlantic Sun,schedule_owner,#9467BD
+121,Little Rock,Sun Belt,schedule_owner,#A55194
+122,LIU Brooklyn,Northeast,schedule_owner,#E7BA52
+123,Long Beach St.,Big West,schedule_owner,#17BECF
+124,Longwood,Big South,schedule_owner,#7F7F7F
+125,Louisiana Tech,Conference USA,schedule_owner,#5254A3
+126,Louisville,ACC,schedule_owner,#1F77B4
+127,Loyola Marymount,West Coast,schedule_owner,#2196F3
+128,LSU,SEC,schedule_owner,#D6616B
+129,Maine,America East,schedule_owner,#FF7F0E
+130,Manhattan,MAAC,schedule_owner,#8CA252
+131,Marist,MAAC,schedule_owner,#8CA252
+132,Marshall,Conference USA,schedule_owner,#5254A3
+133,Maryland,Big Ten,schedule_owner,#BCBD22
+134,Massachusetts,Atlantic 10,schedule_owner,#D62728
+135,McNeese St.,Southland,schedule_owner,#7B4173
+136,Memphis,American Athletic,schedule_owner,#2CA02C
+137,Mercer,Southern,schedule_owner,#E7969C
+138,Miami (FL),ACC,schedule_owner,#1F77B4
+139,Miami (OH),Mid-American,schedule_owner,#CEDB9C
+140,Michigan,Big Ten,schedule_owner,#BCBD22
+141,Michigan St.,Big Ten,schedule_owner,#BCBD22
+142,Middle Tenn.,Conference USA,schedule_owner,#5254A3
+143,Milwaukee,Horizon League,schedule_owner,#6B6ECF
+144,Minnesota,Big Ten,schedule_owner,#BCBD22
+145,Mississippi St.,SEC,schedule_owner,#D6616B
+146,Mississippi Val.,SWAC,schedule_owner,#CE6DBD
+147,Missouri,SEC,schedule_owner,#D6616B
+148,Missouri St.,Missouri Valley,schedule_owner,#8C6D31
+149,Monmouth,MAAC,schedule_owner,#8CA252
+150,Morehead St.,Ohio Valley,schedule_owner,#E7CB94
+151,Mt. St. Mary's,Northeast,schedule_owner,#E7BA52
+152,Murray St.,Ohio Valley,schedule_owner,#E7CB94
+153,N.C. A&T,MEAC,schedule_owner,#B5CF6B
+154,N.C. Central,MEAC,schedule_owner,#B5CF6B
+155,Navy,Patriot League,schedule_owner,#AD494A
+156,Nebraska,Big Ten,schedule_owner,#BCBD22
+157,Nevada,Mountain West,schedule_owner,#BD9E39
+158,New Mexico,Mountain West,schedule_owner,#BD9E39
+159,New Mexico St.,Western Athletic,schedule_owner,#4CAF50
+160,New Orleans,Southland,schedule_owner,#7B4173
+161,Niagara,MAAC,schedule_owner,#8CA252
+162,Nicholls St.,Southland,schedule_owner,#7B4173
+163,NJIT,Atlantic Sun,schedule_owner,#9467BD
+164,Norfolk St.,MEAC,schedule_owner,#B5CF6B
+165,North Carolina,ACC,schedule_owner,#1F77B4
+166,North Carolina St.,ACC,schedule_owner,#1F77B4
+167,North Dakota,Western Athletic,schedule_owner,#4CAF50
+168,North Dakota St.,The Summit League,schedule_owner,#DE9ED6
+169,North Florida,Atlantic Sun,schedule_owner,#9467BD
+170,Northeastern,Colonial Athletic,schedule_owner,#393B79
+171,Northern Colo.,Western Athletic,schedule_owner,#4CAF50
+172,Northern Ill.,Mid-American,schedule_owner,#CEDB9C
+173,Northern Ky.,Horizon League,schedule_owner,#6B6ECF
+174,Northwestern,Big Ten,schedule_owner,#BCBD22
+175,Northwestern St.,Southland,schedule_owner,#7B4173
+176,Notre Dame,ACC,schedule_owner,#1F77B4
+177,NYIT,Independent,schedule_owner,#9C9EDE
+178,Oakland,Horizon League,schedule_owner,#6B6ECF
+179,Ohio,Mid-American,schedule_owner,#CEDB9C
+180,Ohio St.,Big Ten,schedule_owner,#BCBD22
+181,Oklahoma,Big 12,schedule_owner,#8C564B
+182,Oklahoma St.,Big 12,schedule_owner,#8C564B
+183,Old Dominion,Conference USA,schedule_owner,#5254A3
+184,Ole Miss,SEC,schedule_owner,#D6616B
+185,Omaha,The Summit League,schedule_owner,#DE9ED6
+186,Oral Roberts,The Summit League,schedule_owner,#DE9ED6
+187,Oregon,Pac-12,schedule_owner,#843C39
+188,Oregon St.,Pac-12,schedule_owner,#843C39
+189,Pacific,West Coast,schedule_owner,#2196F3
+190,Penn,Ivy League,schedule_owner,#637939
+191,Penn St.,Big Ten,schedule_owner,#BCBD22
+192,Pepperdine,West Coast,schedule_owner,#2196F3
+193,Pittsburgh,ACC,schedule_owner,#1F77B4
+194,Portland,West Coast,schedule_owner,#2196F3
+195,Prairie View,SWAC,schedule_owner,#CE6DBD
+196,Presbyterian,Big South,schedule_owner,#7F7F7F
+197,Princeton,Ivy League,schedule_owner,#637939
+198,Purdue,Big Ten,schedule_owner,#BCBD22
+199,Quinnipiac,MAAC,schedule_owner,#8CA252
+200,Radford,Big South,schedule_owner,#7F7F7F
+201,Rhode Island,Atlantic 10,schedule_owner,#D62728
+202,Rice,Conference USA,schedule_owner,#5254A3
+203,Richmond,Atlantic 10,schedule_owner,#D62728
+204,Rider,MAAC,schedule_owner,#8CA252
+205,Rutgers,Big Ten,schedule_owner,#BCBD22
+206,Sacramento St.,Western Athletic,schedule_owner,#4CAF50
+207,Sacred Heart,Northeast,schedule_owner,#E7BA52
+208,Saint Joseph's,Atlantic 10,schedule_owner,#D62728
+209,Saint Louis,Atlantic 10,schedule_owner,#D62728
+210,Saint Peter's,MAAC,schedule_owner,#8CA252
+211,Sam Houston St.,Southland,schedule_owner,#7B4173
+212,Samford,Southern,schedule_owner,#E7969C
+213,San Diego,West Coast,schedule_owner,#2196F3
+214,San Diego St.,Mountain West,schedule_owner,#BD9E39
+215,San Francisco,West Coast,schedule_owner,#2196F3
+216,San Jose St.,Mountain West,schedule_owner,#BD9E39
+217,Santa Clara,West Coast,schedule_owner,#2196F3
+218,Savannah St.,MEAC,schedule_owner,#B5CF6B
+219,Seattle,Western Athletic,schedule_owner,#4CAF50
+220,Seton Hall,Big East,schedule_owner,#E377C2
+221,Siena,MAAC,schedule_owner,#8CA252
+222,SIUE,Ohio Valley,schedule_owner,#E7CB94
+223,South Ala.,Sun Belt,schedule_owner,#A55194
+224,South Carolina,SEC,schedule_owner,#D6616B
+225,South Dakota St.,The Summit League,schedule_owner,#DE9ED6
+226,South Fla.,American Athletic,schedule_owner,#2CA02C
+227,Southeastern La.,Southland,schedule_owner,#7B4173
+228,Southern California,Pac-12,schedule_owner,#843C39
+229,Southern Ill.,Missouri Valley,schedule_owner,#8C6D31
+230,Southern Miss.,Conference USA,schedule_owner,#5254A3
+231,Southern U.,SWAC,schedule_owner,#CE6DBD
+232,St. Bonaventure,Atlantic 10,schedule_owner,#D62728
+233,St. John's (NY),Big East,schedule_owner,#E377C2
+234,St. Mary's (CA),West Coast,schedule_owner,#2196F3
+235,Stanford,Pac-12,schedule_owner,#843C39
+236,Stephen F. Austin,Southland,schedule_owner,#7B4173
+237,Stetson,Atlantic Sun,schedule_owner,#9467BD
+238,Stony Brook,America East,schedule_owner,#FF7F0E
+239,TCU,Big 12,schedule_owner,#8C564B
+240,Tennessee,SEC,schedule_owner,#D6616B
+241,Tennessee Tech,Ohio Valley,schedule_owner,#E7CB94
+242,Texas,Big 12,schedule_owner,#8C564B
+243,Texas A&M,SEC,schedule_owner,#D6616B
+244,Texas Southern,SWAC,schedule_owner,#CE6DBD
+245,Texas St.,Sun Belt,schedule_owner,#A55194
+246,Texas Tech,Big 12,schedule_owner,#8C564B
+247,Texas-Arlington,Sun Belt,schedule_owner,#A55194
+248,The Citadel,Southern,schedule_owner,#E7969C
+249,Toledo,Mid-American,schedule_owner,#CEDB9C
+250,Towson,Colonial Athletic,schedule_owner,#393B79
+251,Troy,Sun Belt,schedule_owner,#A55194
+252,Tulane,American Athletic,schedule_owner,#2CA02C
+253,UAB,Conference USA,schedule_owner,#5254A3
+254,UC Davis,Big West,schedule_owner,#17BECF
+255,UC Irvine,Big West,schedule_owner,#17BECF
+256,UC Riverside,Big West,schedule_owner,#17BECF
+257,UC Santa Barbara,Big West,schedule_owner,#17BECF
+258,UCF,American Athletic,schedule_owner,#2CA02C
+259,UCLA,Pac-12,schedule_owner,#843C39
+260,UConn,American Athletic,schedule_owner,#2CA02C
+261,UMass Lowell,America East,schedule_owner,#FF7F0E
+262,UMBC,America East,schedule_owner,#FF7F0E
+263,UMES,MEAC,schedule_owner,#B5CF6B
+264,UNC Asheville,Big South,schedule_owner,#7F7F7F
+265,UNCG,Southern,schedule_owner,#E7969C
+266,UNCW,Colonial Athletic,schedule_owner,#393B79
+267,UNLV,Mountain West,schedule_owner,#BD9E39
+268,USC Upstate,Atlantic Sun,schedule_owner,#9467BD
+269,UT Martin,Ohio Valley,schedule_owner,#E7CB94
+270,Utah,Pac-12,schedule_owner,#843C39
+271,Utah Valley,Western Athletic,schedule_owner,#4CAF50
+272,UTRGV,Western Athletic,schedule_owner,#4CAF50
+273,UTSA,Conference USA,schedule_owner,#5254A3
+274,Valparaiso,Horizon League,schedule_owner,#6B6ECF
+275,Vanderbilt,SEC,schedule_owner,#D6616B
+276,VCU,Atlantic 10,schedule_owner,#D62728
+277,Villanova,Big East,schedule_owner,#E377C2
+278,Virginia,ACC,schedule_owner,#1F77B4
+279,Virginia Tech,ACC,schedule_owner,#1F77B4
+280,VMI,Southern,schedule_owner,#E7969C
+281,Wagner,Northeast,schedule_owner,#E7BA52
+282,Wake Forest,ACC,schedule_owner,#1F77B4
+283,Washington,Pac-12,schedule_owner,#843C39
+284,Washington St.,Pac-12,schedule_owner,#843C39
+285,West Virginia,Big 12,schedule_owner,#8C564B
+286,Western Caro.,Southern,schedule_owner,#E7969C
+287,Western Ill.,The Summit League,schedule_owner,#DE9ED6
+288,Western Ky.,Conference USA,schedule_owner,#5254A3
+289,Western Mich.,Mid-American,schedule_owner,#CEDB9C
+290,Wichita St.,Missouri Valley,schedule_owner,#8C6D31
+291,William & Mary,Colonial Athletic,schedule_owner,#393B79
+292,Winthrop,Big South,schedule_owner,#7F7F7F
+293,Wofford,Southern,schedule_owner,#E7969C
+294,Wright St.,Horizon League,schedule_owner,#6B6ECF
+295,Xavier,Big East,schedule_owner,#E377C2
+296,Yale,Ivy League,schedule_owner,#637939
+297,Youngstown St.,Horizon League,schedule_owner,#6B6ECF
+298,Bryant,Northeast,opponent_only,#E7BA52
+299,Georgetown,Big East,opponent_only,#E377C2
+300,Southeast Mo. St.,Ohio Valley,opponent_only,#E7CB94
